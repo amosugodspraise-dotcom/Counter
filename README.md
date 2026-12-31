@@ -4,7 +4,7 @@ A simple and interactive counter application built with HTML, CSS, and JavaScrip
 
 ## 🚀 Live Demo
 
-[View Live Demo](https://YOUR-USERNAME.github.io/Counter/)
+[View Live Demo](https://amosugodspraise-dotcom.github.io/Counter/)
 
 ## 📌 About the Project
 
